@@ -1,0 +1,1 @@
+_Por motivos laborales y personales individuales, el equipo no puede coordinar un daily sprint por día. Se buscará como mínimo una reunión por semana, que aporte el mismo valor que una ruenión diaria, para su posterior registro._

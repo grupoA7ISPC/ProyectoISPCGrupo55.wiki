@@ -11,3 +11,13 @@ Maximizar el tratamiento de todo lo concerniente al grupo en diversos documentos
 Creación de varias ramas, una por cada integrante del grupo, una de Decisiones y votaciones.
 Participación en la creación de las historias de usuario, comentando 2 o más issues.
 Definir nombre para el proyecto y para el grupo en documento destinado a tal fin en la rama Decisiones-y-Votaciones.
+
+* **Reunión del 28/09**
+Se trataron los siguientes temas:
+- corroborar requerimientos y funcionalidad final del sistema: discusión acerca de hasta dónde y qué abarcan las
+funcionalidades del sistema. Se definió cómo se trabajará con los requerimientos y se deberán subir en el repositorio
+- validar nombre final para la web. se realizó la propuesta de nombres para la web/app y se decidirá por votación en GitHub
+durante un tiempo definido.
+- fijar fecha de carga de la mayor parte del doc para el. Domingo. Se trabajó en el Documento compartido del ERS IEEE
+- formación de un team de ayuda, donde los que sepan más acerca de un tema ayuden a los demás, fijando días, horarios y tema a explicar(no es un tema a tratar pero es una invitación para que entre todos nos ayudemos). 
+

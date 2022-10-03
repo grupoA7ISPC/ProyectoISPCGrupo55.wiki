@@ -38,7 +38,8 @@ durante un tiempo definido.
 
 
 ** Reunión del 2/10 **
-
+- Se trabajo en conjunto el Documento IEEE830: Se cargaron Requerimientos Funcionales y No Funcionales.
+- Se realiza y carga el mapa de sitio.
 ![image](https://user-images.githubusercontent.com/106456645/193489859-9ae447e6-8bcb-4e29-986b-99553e89e6aa.png)
 
 

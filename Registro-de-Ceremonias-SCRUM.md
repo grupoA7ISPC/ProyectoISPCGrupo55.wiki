@@ -34,6 +34,7 @@ durante un tiempo definido.
 - Se definió el Alcance del sistema.
 - Se termino de redactar la introducción del documento.
 - Se terminó de Completar el propósito.
+
 ![image](https://user-images.githubusercontent.com/106456645/193489885-424f7971-cc4e-44a1-bc95-956f74a9713a.png)
 
 

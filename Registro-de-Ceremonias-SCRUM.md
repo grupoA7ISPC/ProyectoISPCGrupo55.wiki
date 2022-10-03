@@ -40,6 +40,7 @@ durante un tiempo definido.
 ** Reunión del 2/10 **
 - Se trabajó en conjunto el Documento IEEE830: Se definieron y cargaron Requerimientos Funcionales y No Funcionales debatidos en la reunión. Los mismos se definieron mediante: Identificación, Nombre del Requerimiento, Características, Descripción y Prioridad.
 - Se realizó y cargó el mapa de sitio.
+
 ![image](https://user-images.githubusercontent.com/106456645/193489859-9ae447e6-8bcb-4e29-986b-99553e89e6aa.png)
 
 

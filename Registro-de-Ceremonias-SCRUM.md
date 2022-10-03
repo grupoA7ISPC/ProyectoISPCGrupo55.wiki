@@ -11,6 +11,8 @@ Maximizar el tratamiento de todo lo concerniente al grupo en diversos documentos
 Creación de varias ramas, una por cada integrante del grupo, una de Decisiones y votaciones.
 Participación en la creación de las historias de usuario, comentando 2 o más issues.
 Definir nombre para el proyecto y para el grupo en documento destinado a tal fin en la rama Decisiones-y-Votaciones.
+![Imagen de WhatsApp 2022-10-01 a las 00 29 14](https://user-images.githubusercontent.com/106456645/193490024-cb2ecd15-1933-4f05-9202-27f6b185b01f.jpg)
+
 
 * **Reunión del 28/09**
 Se trataron los siguientes temas:
@@ -26,9 +28,17 @@ durante un tiempo definido.
 - Se realizo un ajuste de seguridad para que a la hora de realizar un merge en la rama main deba ser aprobado por 5 integrantes del grupo. 
 
 
+
 ** Reunión del 30/09 ** 
 - Se continuó con la carga en conjunto del Documento IEEE830.
 - Se definió el Alcance del sistema.
 - Se termino de redactar la introducción del documento.
 - Se terminó de Completar el propósito.
+![image](https://user-images.githubusercontent.com/106456645/193489885-424f7971-cc4e-44a1-bc95-956f74a9713a.png)
+
+
+** Reunión del 2/10 **
+
+![image](https://user-images.githubusercontent.com/106456645/193489859-9ae447e6-8bcb-4e29-986b-99553e89e6aa.png)
+
 

@@ -21,6 +21,10 @@ durante un tiempo definido.
 - fijar fecha de carga de la mayor parte del doc para el. Domingo. Se trabajó en el Documento compartido del ERS IEEE
 - formación de un team de ayuda, donde los que sepan más acerca de un tema ayuden a los demás, fijando días, horarios y tema a explicar(no es un tema a tratar pero es una invitación para que entre todos nos ayudemos). 
 
+** Reunión del 29/09**
+- Se realizo un ajuste de seguridad para que a la hora de realizar un merge en la rama main deba ser aprobado por 5 integrantes del grupo. 
+
+
 ** Reunión del 30/09 ** 
 - Se continuó con la carga en conjunto del Documento IEEE830.
 - Se definió el Alcance del sistema.

@@ -14,12 +14,13 @@ Definir nombre para el proyecto y para el grupo en documento destinado a tal fin
 
 * **Reunión del 28/09**
 Se trataron los siguientes temas:
-- corroborar requerimientos y funcionalidad final del sistema: discusión acerca de hasta dónde y qué abarcan las
+  corroborar requerimientos y funcionalidad final del sistema: discusión acerca de hasta dónde y qué abarcan las
 funcionalidades del sistema. Se definió cómo se trabajará con los requerimientos y se deberán subir en el repositorio
-- validar nombre final para la web. se realizó la propuesta de nombres para la web/app y se decidirá por votación en GitHub
+  validar nombre final para la web. se realizó la propuesta de nombres para la web/app y se decidirá por votación en GitHub
 durante un tiempo definido.
-- fijar fecha de carga de la mayor parte del doc para el. Domingo. Se trabajó en el Documento compartido del ERS IEEE
-- formación de un team de ayuda, donde los que sepan más acerca de un tema ayuden a los demás, fijando días, horarios y tema a explicar(no es un tema a tratar pero es una invitación para que entre todos nos ayudemos). 
+  fijar fecha de carga de la mayor parte del doc para el. Domingo. Se trabajó en el Documento compartido del ERS IEEE
+  formación de un team de ayuda, donde los que sepan más acerca de un tema ayuden a los demás, fijando días, horarios y tema a explicar(no es un tema a tratar pero es una invitación para que entre todos nos ayudemos). 
+![image](https://user-images.githubusercontent.com/106456645/193489725-5dd0015e-4fc4-4fd7-b4cb-e5465ec713ca.png)
 
 ** Reunión del 29/09**
 - Se realizo un ajuste de seguridad para que a la hora de realizar un merge en la rama main deba ser aprobado por 5 integrantes del grupo. 

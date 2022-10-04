@@ -8,7 +8,7 @@
 
 
 
-##### ​Nuestro Discord: [Link](https://discord.gg/p2BPVwB6)
+##### ​Nuestro Discord: [Link](https://discord.gg/8MWmA39R)
 
 <h2>​​🛠️​SCRUM Team  </h2>
 <ul>

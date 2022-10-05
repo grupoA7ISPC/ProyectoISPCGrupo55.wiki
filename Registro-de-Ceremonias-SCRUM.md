@@ -46,10 +46,10 @@ durante un tiempo definido.
 
 
 * **Reunión del 03/10**
-•	Se trabajó en conjunto en Repositorio Github:
-•	Se generaron issues correspondientes a US, se asignaron correspondientemente a cada integrante del grupo. Cada colaborador le incorporo a cada issue una breve reseña de su contenido, a modo de enunciado y se le asignaron labels a las mismas.
-•	Se realizó un breve debate sobre el siguiente Sprint N° 1
-•	Se modifico el home de la wiki.
+- 	Se trabajó en conjunto en Repositorio Github:
+- 	Se generaron issues correspondientes a US, se asignaron correspondientemente a cada integrante del grupo. Cada colaborador le incorporo a cada issue una breve reseña de su contenido, a modo de enunciado y se le asignaron labels a las mismas.
+- 	Se realizó un breve debate sobre el siguiente Sprint N° 1
+- 	Se modifico el home de la wiki.
 
 ![image](https://user-images.githubusercontent.com/107326897/193973219-95f5b6fa-8939-40d2-81d0-551b4e5dc68e.png)
 ![image](https://user-images.githubusercontent.com/107326897/193973244-46721787-c68f-4ca1-87b6-7a07865ae511.png)

@@ -51,8 +51,9 @@ durante un tiempo definido.
 •	Se realizó un breve debate sobre el siguiente Sprint N° 1
 •	Se modifico el home de la wiki.
 
-![image](https://user-images.githubusercontent.com/107326897/193972853-1b0e5f16-41f0-42f7-8496-43f67509b6ac.png)
-![image](https://user-images.githubusercontent.com/107326897/193972891-ed8ba5ee-e4e7-4c54-9317-5a12505b2c57.png)
+![image](https://user-images.githubusercontent.com/107326897/193973219-95f5b6fa-8939-40d2-81d0-551b4e5dc68e.png)
+![image](https://user-images.githubusercontent.com/107326897/193973244-46721787-c68f-4ca1-87b6-7a07865ae511.png)
+
 
 
 

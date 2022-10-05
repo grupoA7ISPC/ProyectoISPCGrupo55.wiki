@@ -45,3 +45,14 @@ durante un tiempo definido.
 ![image](https://user-images.githubusercontent.com/106456645/193489859-9ae447e6-8bcb-4e29-986b-99553e89e6aa.png)
 
 
+* **Reunión del 03/10**
+•	Se trabajó en conjunto en Repositorio Github:
+•	Se generaron issues correspondientes a US, se asignaron correspondientemente a cada integrante del grupo. Cada colaborador le incorporo a cada issue una breve reseña de su contenido, a modo de enunciado y se le asignaron labels a las mismas.
+•	Se realizó un breve debate sobre el siguiente Sprint N° 1
+•	Se modifico el home de la wiki.
+
+![image](https://user-images.githubusercontent.com/107326897/193972853-1b0e5f16-41f0-42f7-8496-43f67509b6ac.png)
+![image](https://user-images.githubusercontent.com/107326897/193972891-ed8ba5ee-e4e7-4c54-9317-5a12505b2c57.png)
+
+
+

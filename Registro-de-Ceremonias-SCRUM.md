@@ -55,5 +55,16 @@ durante un tiempo definido.
 ![image](https://user-images.githubusercontent.com/107326897/193973244-46721787-c68f-4ca1-87b6-7a07865ae511.png)
 
 
+####  Reunion del 14/10:
+* configuración de vsc y extensiones 
+* Se despegaron dudas de como usar bien git y github para trabajo colaborativo.
+* Se definió el MVC.
+* se seleccionó la paleta de colores, fotos, fuentes a usar en la web. 
+* Se dividieron las tareas.
+
+![Imagen reunion](https://github.com/estebanmartins/PruebasProyectoISPC/blob/main/fotoreunion.png)
+
+
+
 
 

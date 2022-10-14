@@ -1,4 +1,4 @@
-_Por motivos laborales y personales individuales, el equipo no puede coordinar un daily sprint por día. Se buscará como mínimo una reunión por semana, que aporte el mismo valor que una ruenión diaria, para su posterior registro._
+_Por motivos laborales y personales individuales, el equipo no puede coordinar un daily sprint por día. Se buscará como mínimo una reunión por semana, que aporte el mismo valor que una Reunión diaria, para su posterior registro._
 
 ### Reunión del 19/09
 Se debatió el propósito del software a desarrollar, para esclarecer a todo el scrum team el objetivo del producto en su primera versión final. Además, se empezó a trabajar con el documento IEEE 830, aclarando sus términos punto por punto. En esta primera reunión establecimos debate sobre: PROPÓSITO, DEFINICIONES-ACRONIMOS-ABREVIATURAS, CARACTERÍSTICAS DEL USUARIO, PRODUCT BACKLOG e HISTORIAS DE USUARIO, que esperamos integrar en la próxima reunión, y proceder con las restantes secciones del documento. 
@@ -55,7 +55,7 @@ durante un tiempo definido.
 ![image](https://user-images.githubusercontent.com/107326897/193973244-46721787-c68f-4ca1-87b6-7a07865ae511.png)
 
 
-###  Reunion del 14/10:
+###  Reunión del 14/10
 * configuración de vsc y extensiones 
 * Se despegaron dudas de como usar bien git y github para trabajo colaborativo.
 * Se definió el MVC.

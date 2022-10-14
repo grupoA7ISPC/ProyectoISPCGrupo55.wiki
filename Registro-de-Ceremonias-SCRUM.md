@@ -1,9 +1,9 @@
 _Por motivos laborales y personales individuales, el equipo no puede coordinar un daily sprint por día. Se buscará como mínimo una reunión por semana, que aporte el mismo valor que una ruenión diaria, para su posterior registro._
 
-* **Reunión del 19/09**
+### Reunión del 19/09
 Se debatió el propósito del software a desarrollar, para esclarecer a todo el scrum team el objetivo del producto en su primera versión final. Además, se empezó a trabajar con el documento IEEE 830, aclarando sus términos punto por punto. En esta primera reunión establecimos debate sobre: PROPÓSITO, DEFINICIONES-ACRONIMOS-ABREVIATURAS, CARACTERÍSTICAS DEL USUARIO, PRODUCT BACKLOG e HISTORIAS DE USUARIO, que esperamos integrar en la próxima reunión, y proceder con las restantes secciones del documento. 
 
-* **Reunión del 25/09**
+### Reunión del 25/09
 Con participación de los 10 integrantes en canal audio y video de Discord, comenzó la reunión tratando con mucho énfasis en la cuestión organizativa del grupo. Se tomaron las siguientes decisiones:
 Realizar 2 reuniones semanales los días miércoles y domingos, a las 23hs. 
 Que todos los integrantes del grupo sean Owner en la organización (en github).
@@ -14,7 +14,7 @@ Definir nombre para el proyecto y para el grupo en documento destinado a tal fin
 ![Imagen de WhatsApp 2022-10-01 a las 00 29 14](https://user-images.githubusercontent.com/106456645/193490024-cb2ecd15-1933-4f05-9202-27f6b185b01f.jpg)
 
 
-* **Reunión del 28/09**
+### Reunión del 28/09
 Se trataron los siguientes temas:
   corroborar requerimientos y funcionalidad final del sistema: discusión acerca de hasta dónde y qué abarcan las
 funcionalidades del sistema. Se definió cómo se trabajará con los requerimientos y se deberán subir en el repositorio
@@ -24,12 +24,12 @@ durante un tiempo definido.
   formación de un team de ayuda, donde los que sepan más acerca de un tema ayuden a los demás, fijando días, horarios y tema a explicar(no es un tema a tratar pero es una invitación para que entre todos nos ayudemos). 
 ![image](https://user-images.githubusercontent.com/106456645/193489725-5dd0015e-4fc4-4fd7-b4cb-e5465ec713ca.png)
 
-** Reunión del 29/09**
+### Reunión del 29/09
 - Se realizo un ajuste de seguridad para que a la hora de realizar un merge en la rama main deba ser aprobado por 5 integrantes del grupo. 
 
 
 
-** Reunión del 30/09 ** 
+### Reunión del 30/09 
 - Se continuó con la carga en conjunto del Documento IEEE830.
 - Se definió el Alcance del sistema.
 - Se termino de redactar la introducción del documento.
@@ -38,14 +38,14 @@ durante un tiempo definido.
 ![image](https://user-images.githubusercontent.com/106456645/193489885-424f7971-cc4e-44a1-bc95-956f74a9713a.png)
 
 
-** Reunión del 2/10 **
+### Reunión del 2/10 
 - Se trabajó en conjunto el Documento IEEE830: Se definieron y cargaron Requerimientos Funcionales y No Funcionales debatidos en la reunión. Los mismos se definieron mediante: Identificación, Nombre del Requerimiento, Características, Descripción y Prioridad.
 - Se realizó y cargó el mapa de sitio.
 
 ![image](https://user-images.githubusercontent.com/106456645/193489859-9ae447e6-8bcb-4e29-986b-99553e89e6aa.png)
 
 
-* **Reunión del 03/10**
+### Reunión del 03/10
 - 	Se trabajó en conjunto en Repositorio Github:
 - 	Se generaron issues correspondientes a US, se asignaron correspondientemente a cada integrante del grupo. Cada colaborador le incorporo a cada issue una breve reseña de su contenido, a modo de enunciado y se le asignaron labels a las mismas.
 - 	Se realizó un breve debate sobre el siguiente Sprint N° 1
@@ -55,7 +55,7 @@ durante un tiempo definido.
 ![image](https://user-images.githubusercontent.com/107326897/193973244-46721787-c68f-4ca1-87b6-7a07865ae511.png)
 
 
-####  Reunion del 14/10:
+###  Reunion del 14/10:
 * configuración de vsc y extensiones 
 * Se despegaron dudas de como usar bien git y github para trabajo colaborativo.
 * Se definió el MVC.

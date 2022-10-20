@@ -64,7 +64,10 @@ durante un tiempo definido.
 
 ![Imagen reunion](https://github.com/estebanmartins/PruebasProyectoISPC/blob/main/fotoreunion.png)
 
-
-
-
-
+### Reunión del 18/10
+Informe a lo largo de todo el día, previo a la finalización del Sprint 1: 
+* Se crearon las carpetas Controller, Model y View. 
+* Se subieron los archivos trabajados en la rama desarrollo_Sprint1 a la rama MAIN, a sus correspondientes carpetas.
+* Se arregló un bug en el nav de ciertos HTML. 
+* Se refinaron detalles del modelo DER. 
+* Se refinaron detalles en el repositorio GitHub acorde a la fecha de entrega del Sprint 1 a las 23:59hs.

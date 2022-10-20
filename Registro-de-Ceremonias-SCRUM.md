@@ -1,5 +1,7 @@
 _Por motivos laborales y personales individuales, el equipo no puede coordinar un daily sprint por día. Se buscará como mínimo una reunión por semana, que aporte el mismo valor que una Reunión diaria, para su posterior registro._
 
+# SPRINT 0
+
 ### Reunión del 19/09
 Se debatió el propósito del software a desarrollar, para esclarecer a todo el scrum team el objetivo del producto en su primera versión final. Además, se empezó a trabajar con el documento IEEE 830, aclarando sus términos punto por punto. En esta primera reunión establecimos debate sobre: PROPÓSITO, DEFINICIONES-ACRONIMOS-ABREVIATURAS, CARACTERÍSTICAS DEL USUARIO, PRODUCT BACKLOG e HISTORIAS DE USUARIO, que esperamos integrar en la próxima reunión, y proceder con las restantes secciones del documento. 
 
@@ -44,6 +46,7 @@ durante un tiempo definido.
 
 ![image](https://user-images.githubusercontent.com/106456645/193489859-9ae447e6-8bcb-4e29-986b-99553e89e6aa.png)
 
+# SPRINT 1
 
 ### Reunión del 03/10
 - 	Se trabajó en conjunto en Repositorio Github:
@@ -53,7 +56,6 @@ durante un tiempo definido.
 
 ![image](https://user-images.githubusercontent.com/107326897/193973219-95f5b6fa-8939-40d2-81d0-551b4e5dc68e.png)
 ![image](https://user-images.githubusercontent.com/107326897/193973244-46721787-c68f-4ca1-87b6-7a07865ae511.png)
-
 
 ###  Reunión del 13/10
 * configuración de vsc y extensiones 
@@ -71,3 +73,6 @@ Informe a lo largo de todo el día, previo a la finalización del Sprint 1:
 * Se arregló un bug en el nav de ciertos HTML. 
 * Se refinaron detalles del modelo DER. 
 * Se refinaron detalles en el repositorio GitHub acorde a la fecha de entrega del Sprint 1 a las 23:59hs.
+
+# SPRINT 2
+### Reunión del 

@@ -75,4 +75,14 @@ Informe a lo largo de todo el día, previo a la finalización del Sprint 1:
 * Se refinaron detalles en el repositorio GitHub acorde a la fecha de entrega del Sprint 1 a las 23:59hs.
 
 # SPRINT 2
-### Reunión del 
+### Reunión del 19/10
+* Se resaltaron los puntos primordiales de Scrum (Scrum Team y Scrum Master). Reforzamos la idea de equipo, conversamos los puntos negativos del anterior Sprint y fijamos objetivos para mejorarlos de cara al Sprint 2. 
+* Se definió el Sprint Backlog. 
+* Se crea la rama "sprint2" como nuevo entorno de desarrollo.
+
+### Reunión del 21/10
+* Se refinó el Sprint Backlog. 
+* Se repartieron las tareas para el Sprint 2. 
+
+### Reunión del 26/10
+*

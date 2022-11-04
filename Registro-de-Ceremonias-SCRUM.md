@@ -86,3 +86,12 @@ Informe a lo largo de todo el día, previo a la finalización del Sprint 1:
 
 ### Reunión del 26/10
 *
+
+### Reunión del 04/11
+Se dio a conocer un problema con el Sistema de Host y pasó como tarea a arreglar.
+Se revisó el Script de SQL en base al modelo relacional.
+Se comenzó con la pre producción del guion (búsqueda de referencias, ejemplos de como hacer el video, ideas de planos de cámara, etc).
+![image](https://user-images.githubusercontent.com/30012226/199877714-a631a4ce-eed7-4f4f-8112-6a2a130f8e3a.png)
+
+
+

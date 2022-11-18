@@ -1,0 +1,2 @@
+En el siguiente enlace se encuentra el video producido por el equipo de desarrollo del grupo 55 ISPC años 2022.
+[Video Mis Rutinas](https://drive.google.com/drive/folders/1w-0R7IHD5a8vfrvplcKmDtt3V1xTglWZ?usp=share_link)

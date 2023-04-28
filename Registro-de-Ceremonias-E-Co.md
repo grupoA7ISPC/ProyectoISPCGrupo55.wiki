@@ -7,6 +7,8 @@ Daily 01: Se debatió el nuevo camino a seguir para el proyecto.
 * Se designo nuevo scrum master.
 * Se comenzó a cargar el backlog para distribuir tareas.
 * Se comenzaron a analizar nuevos requerimientos para las funcionalidades de e-commerce.
+* Se completaron todas las TK correspondientes al sprint 0.
+* Se empezaron a asignar las TK correspondientes al sprint 1. 
 
 
 ![Captura de pantalla 1er reunión 2023](https://user-images.githubusercontent.com/30012226/232259585-06424d15-74de-4e5f-b924-5c900014688d.jpg)
